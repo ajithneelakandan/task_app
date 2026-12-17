@@ -33,40 +33,84 @@
 // Input: 1
 // Output: Monday
 
+// import 'dart:io';
+
+// void main() {
+//   stdout.write("Enter your number : ");
+//   String? name = stdin.readLineSync();
+//   int? day = int.tryParse(name ?? "");
+
+//   if (day == null) {
+//     print("Enter a valid number");
+//   } else if (day < 1 || day > 7) {
+//     print("Enter a valid number between  1 to 7");
+//   } else {
+//     switch (day) {
+//       case 1:
+//         print("Monday");
+//         break;
+//       case 2:
+//         print("Tuesday");
+//         break;
+//       case 3:
+//         print("Wednesday");
+//         break;
+//       case 4:
+//         print("Thursday");
+//         break;
+//       case 5:
+//         print("Friday");
+//         break;
+//       case 6:
+//         print("Saturday");
+//         break;
+//       case 7:
+//         print("Sunday");
+//         break;
+//     }
+//   }
+// }
+
+// 2. Calculator
+
+// Create a simple calculator using switch.
+// - + → Addition
+// - - → Subtraction
+// - * → Multiplication
+// - / → Division
+// Example:
+// Input: 10
+// Input: 5
+// Operator: +
+// Output: 15
+
 import 'dart:io';
 
 void main() {
-  stdout.write("Enter your number : ");
-  String? name = stdin.readLineSync();
-  int? day = int.tryParse(name ?? "");
-
-  if (day == null) {
-    print("Enter a valid number");
-  } else if (day < 1 || day > 7) {
-    print("Enter a valid number between  1 to 7");
-  } else {
-    switch (day) {
-      case 1:
-        print("Monday");
-        break;
-      case 2:
-        print("Tuesday");
-        break;
-      case 3:
-        print("Wednesday");
-        break;
-      case 4:
-        print("Thursday");
-        break;
-      case 5:
-        print("Friday");
-        break;
-      case 6:
-        print("Saturday");
-        break;
-      case 7:
-        print("Sunday");
-        break;
-    }
+  stdout.write("Enter first number : ");
+  double num1 = double.parse(stdin.readLineSync()!);
+  stdout.write("Enter your operation : ");
+  String? operator = stdin.readLineSync();
+  stdout.write("Enter your second number : ");
+  double num2 = double.parse(stdin.readLineSync()!);
+  switch (operator) {
+    case "+":
+      print("Result : ${num1 + num2}");
+      break;
+    case "-":
+      print("Result : ${num1 - num2}");
+      break;
+    case "*":
+      print("Result : ${num1 * num2}");
+      break;
+    case "/":
+      if (num2 == 0) {
+        print("Error");
+      } else {
+        print("Result : ${num1 / num2}");
+      }
+      break;
+    default:
+      print("invalid operator");
   }
 }
