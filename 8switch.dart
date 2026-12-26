@@ -84,33 +84,55 @@
 // Operator: +
 // Output: 15
 
+// import 'dart:io';
+
+// void main() {
+//   stdout.write("Enter first number : ");
+//   double num1 = double.parse(stdin.readLineSync()!);
+//   stdout.write("Enter your operation : ");
+//   String? operator = stdin.readLineSync();
+//   stdout.write("Enter your second number : ");
+//   double num2 = double.parse(stdin.readLineSync()!);
+//   switch (operator) {
+//     case "+":
+//       print("Result : ${num1 + num2}");
+//       break;
+//     case "-":
+//       print("Result : ${num1 - num2}");
+//       break;
+//     case "*":
+//       print("Result : ${num1 * num2}");
+//       break;
+//     case "/":
+//       if (num2 == 0) {
+//         print("Error");
+//       } else {
+//         print("Result : ${num1 / num2}");
+//       }
+//       break;
+//     default:
+//       print("invalid operator");
+//   }
+// }
+
+// 3. Vowel or Consonant
+
+// Accept a character and use switch to check whether it is a vowel.
+
+// Example:
+// Input: a
+// Output: Vowel
+
 import 'dart:io';
 
 void main() {
-  stdout.write("Enter first number : ");
-  double num1 = double.parse(stdin.readLineSync()!);
-  stdout.write("Enter your operation : ");
-  String? operator = stdin.readLineSync();
-  stdout.write("Enter your second number : ");
-  double num2 = double.parse(stdin.readLineSync()!);
-  switch (operator) {
-    case "+":
-      print("Result : ${num1 + num2}");
-      break;
-    case "-":
-      print("Result : ${num1 - num2}");
-      break;
-    case "*":
-      print("Result : ${num1 * num2}");
-      break;
-    case "/":
-      if (num2 == 0) {
-        print("Error");
-      } else {
-        print("Result : ${num1 / num2}");
-      }
+  stdout.write("Enter your first character : ");
+  String character = stdin.readLineSync()!;
+  switch (character) {
+    case "a":
+      print("vowel");
       break;
     default:
-      print("invalid operator");
+      print("consonant");
   }
 }
