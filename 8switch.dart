@@ -322,23 +322,81 @@
 // Example:
 // Input: A
 // Output: Excellent
+
+// import 'dart:io';
+
+// void main() {
+//   stdout.write("Enter your grade : ");
+//   String grade = stdin.readLineSync()!.toUpperCase();
+//   switch (grade) {
+//     case "A":
+//       print("Excellent");
+//     case "B":
+//       print("Very Good");
+//     case "C":
+//       print("Good");
+//     case "D":
+//       print("Average");
+//     case "E":
+//       print("Failed");
+//     default:
+//       print("Enter a valid grade");
+//   }
+// }
+
+// 8. Number of Days in a Month
+
+// Accept a month number and print the number of days.
+
+// Example:
+// Input: 2
+// Output: 28 or 29 days
+
+// (Hint: February has 28 or 29 days.)
+
 import 'dart:io';
 
 void main() {
-  stdout.write("Enter your grade : ");
-  String grade = stdin.readLineSync()!.toUpperCase();
-  switch (grade) {
-    case "A":
-      print("Excellent");
-    case "B":
-      print("Very Good");
-    case "C":
-      print("Good");
-    case "D":
-      print("Average");
-    case "E":
-      print("Failed");
+  stdout.write("Enter your number of the month : ");
+  String num = stdin.readLineSync()!;
+  switch (num) {
+    case "1":
+      print("January has 30 or 31 days");
+      break;
+    case "2":
+      print("February has 28 or 29 days");
+      break;
+    case "3":
+      print("March has 30 or 31 days");
+      break;
+    case "4":
+      print("April has 30 or 31 days");
+      break;
+    case "5":
+      print("May has 30 or 31 days");
+      break;
+    case "6":
+      print("June has 30 or 31 days");
+      break;
+    case "7":
+      print("July has 30 or 31 days");
+      break;
+    case "8":
+      print("August has 30 or 31 days");
+      break;
+    case "9":
+      print("September has 30 or 31 days");
+      break;
+    case "10":
+      print("October has 30 or 31 days");
+      break;
+    case "11":
+      print("November has 30 or 31 days");
+      break;
+    case "12":
+      print("Deceber has 30 or 31 days");
+      break;
     default:
-      print("Enter a valid grade");
+      print("Enter a valid number");
   }
 }
