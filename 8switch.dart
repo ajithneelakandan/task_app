@@ -241,3 +241,72 @@
 //     }
 //   }
 // }
+
+// 6. Simple ATM Menu
+
+// Create an ATM menu using switch.
+// 1. Check Balance
+// 2. Deposit
+// 3. Withdraw
+// 4. Exit
+
+// Initial balance: ₹5000.
+
+// Example:
+// Enter choice: 1
+// Output: Your balance is 5000
+
+import 'dart:io';
+
+void main() {
+  double balance = 5000;
+
+  while (true) {
+    print('\n--- ATM Menu ---');
+    print('1. Check Balance');
+    print('2. Deposit');
+    print('3. Withdraw');
+    print('4. Exit');
+    stdout.write('Enter choice: ');
+
+    final input = stdin.readLineSync();
+    final choice = int.tryParse(input?.trim() ?? '');
+
+    switch (choice) {
+      case 1:
+        print('Your balance is $balance');
+        break;
+
+      case 2:
+        stdout.write('Enter deposit amount: ');
+        final amount = double.tryParse(stdin.readLineSync()?.trim() ?? '');
+        if (amount == null || amount <= 0) {
+          print('Invalid deposit amount.');
+        } else {
+          balance += amount;
+          print('Deposited ₹$amount. New balance: ₹$balance');
+        }
+        break;
+
+      case 3:
+        stdout.write('Enter withdrawal amount: ');
+        final amount = double.tryParse(stdin.readLineSync()?.trim() ?? '');
+        if (amount == null || amount <= 0) {
+          print('Invalid withdrawal amount.');
+        } else if (amount > balance) {
+          print('Insufficient balance.');
+        } else {
+          balance -= amount;
+          print('Withdrew ₹$amount. New balance: ₹$balance');
+        }
+        break;
+
+      case 4:
+        print('Thank you for using the ATM.');
+        return;
+
+      default:
+        print('Invalid choice. Please enter 1 to 4.');
+    }
+  }
+}
