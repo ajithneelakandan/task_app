@@ -145,49 +145,76 @@
 // Input: 3
 // Output: March
 
+// import 'dart:io';
+
+// void main() {
+//   stdout.write("Enter your number : ");
+//   String num = stdin.readLineSync()!;
+//   switch (num) {
+//     case "1":
+//       print("January");
+//       break;
+//     case "2":
+//       print("February");
+//       break;
+//     case "3":
+//       print("March");
+//       break;
+//     case "4":
+//       print("April");
+//       break;
+//     case "5":
+//       print("May");
+//       break;
+//     case "6":
+//       print("June");
+//       break;
+//     case "7":
+//       print("July");
+//       break;
+//     case "8":
+//       print("August");
+//       break;
+//     case "9":
+//       print("September");
+//       break;
+//     case "10":
+//       print("October");
+//       break;
+//     case "11":
+//       print("November");
+//       break;
+//     case "12":
+//       print("December");
+//       break;
+//     default:
+//       print("Enter valid number between 1 and 12");
+//   }
+// }
+
+// 5. Traffic Signal
+
+// Accept a traffic light color and display the appropriate instruction.
+// - Red → Stop
+// - Yellow → Get Ready
+// - Green → Go
+// - Any other color → Invalid Signal
+
 import 'dart:io';
 
 void main() {
-  stdout.write("Enter your number : ");
-  String num = stdin.readLineSync()!;
-  switch (num) {
-    case "1":
-      print("January");
+  stdout.write("Enter your traffic signal : ");
+  String signal = (stdin.readLineSync() ?? "").trim().toLowerCase();
+
+  switch (signal) {
+    case "red":
+      print("Stop");
       break;
-    case "2":
-      print("February");
-      break;
-    case "3":
-      print("March");
-      break;
-    case "4":
-      print("April");
-      break;
-    case "5":
-      print("May");
-      break;
-    case "6":
-      print("June");
-      break;
-    case "7":
-      print("July");
-      break;
-    case "8":
-      print("August");
-      break;
-    case "9":
-      print("September");
-      break;
-    case "10":
-      print("October");
-      break;
-    case "11":
-      print("November");
-      break;
-    case "12":
-      print("December");
-      break;
+    case "yellow":
+      print("Get ready");
+    case "green":
+      print("Go");
     default:
-      print("Enter valid number between 1 and 12");
+      print("Invalid signal");
   }
 }
