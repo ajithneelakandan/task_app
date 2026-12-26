@@ -200,21 +200,44 @@
 // - Green → Go
 // - Any other color → Invalid Signal
 
-import 'dart:io';
+// import 'dart:io';
 
-void main() {
-  stdout.write("Enter your traffic signal : ");
-  String signal = (stdin.readLineSync() ?? "").trim().toLowerCase();
+// void main() {
+//   stdout.write("Enter your traffic signal : ");
+//   String signal = (stdin.readLineSync() ?? "").trim().toLowerCase();
 
-  switch (signal) {
-    case "red":
-      print("Stop");
-      break;
-    case "yellow":
-      print("Get ready");
-    case "green":
-      print("Go");
-    default:
-      print("Invalid signal");
-  }
-}
+//   switch (signal) {
+//     case "red":
+//       print("Stop");
+//       break;
+//     case "yellow":
+//       print("Get ready");
+//     case "green":
+//       print("Go");
+//     default:
+//       print("Invalid signal");
+//   }
+// }
+
+// import 'dart:io';
+
+// void main() {
+//   while (true) {
+//     stdout.write("Enter your traffic signal : ");
+//     String signal = (stdin.readLineSync() ?? "").trim().toLowerCase();
+
+//     switch (signal) {
+//       case "red":
+//         print("Stop");
+//         return; // Exits the program once a valid input is handled
+//       case "yellow":
+//         print("Get ready");
+//         return;
+//       case "green":
+//         print("Go");
+//         return;
+//       default:
+//         print("Invalid colour. Please try again.\n");
+//     }
+//   }
+// }
