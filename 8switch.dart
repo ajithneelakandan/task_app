@@ -123,16 +123,71 @@
 // Input: a
 // Output: Vowel
 
+// import 'dart:io';
+
+// void main() {
+//   stdout.write("Enter your first character : ");
+//   String character = stdin.readLineSync()!;
+//   switch (character) {
+//     case "a":
+//       print("vowel");
+//       break;
+//     default:
+//       print("consonant");
+//   }
+// }
+
+// 4. Month Name
+
+// Accept a number from 1 to 12 and print the corresponding month.
+
+// Example:
+// Input: 3
+// Output: March
+
 import 'dart:io';
 
 void main() {
-  stdout.write("Enter your first character : ");
-  String character = stdin.readLineSync()!;
-  switch (character) {
-    case "a":
-      print("vowel");
+  stdout.write("Enter your number : ");
+  String num = stdin.readLineSync()!;
+  switch (num) {
+    case "1":
+      print("January");
+      break;
+    case "2":
+      print("February");
+      break;
+    case "3":
+      print("March");
+      break;
+    case "4":
+      print("April");
+      break;
+    case "5":
+      print("May");
+      break;
+    case "6":
+      print("June");
+      break;
+    case "7":
+      print("July");
+      break;
+    case "8":
+      print("August");
+      break;
+    case "9":
+      print("September");
+      break;
+    case "10":
+      print("October");
+      break;
+    case "11":
+      print("November");
+      break;
+    case "12":
+      print("December");
       break;
     default:
-      print("consonant");
+      print("Enter valid number between 1 and 12");
   }
 }
