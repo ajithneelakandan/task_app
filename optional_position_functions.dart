@@ -10,10 +10,31 @@
 // displayDetails("Ajith");
 // displayDetails("Rahul", 25);
 
+// void main() {
+//   printdisplayDetails("Rahul");
+// }
+
+// void printdisplayDetails(String name, [int? age = 18]) {
+//   print("$name, $age");
+// }
+
+// 2. Greeting Message
+
+// Create a function that accepts:
+// - Name (required)
+// - Greeting message (optional, default: "Hello")
+// Example:
+// greet("Ajith");
+// greet("Rahul", "Good Morning");
+
+// Expected output:
+// Hello Ajith
+// Good Morning Rahul
+
 void main() {
-  printdisplayDetails("Rahul");
+  printgreetMessage("Rahul");
 }
 
-void printdisplayDetails(String name, [int? age = 18]) {
-  print("$name, $age");
+void printgreetMessage(String name, [String? greet = "Hello"]) {
+  print("$name,$greet");
 }
