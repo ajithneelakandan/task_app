@@ -482,7 +482,8 @@
 // Unlike extends, a class can use multiple mixins.
 // Mixins are useful for reusing common behavior without creating complex inheritance hierarchies.
 
-// As a beginner, remember this simple rule:
+// As a beginnerconstructor
+//, remember this simple rule:
 
 // extends = inherit from one parent class.
 // with = add reusable behavior from one or more mixins.
@@ -543,7 +544,7 @@
 // void main() {
 //   Student.teacher();
 //   Student.student();
-// }
+// }used in api calling
 
 // 4. Constant Constructor
 
@@ -1081,7 +1082,7 @@
 //   }
 // }
 
-// abstraction 
+// abstraction
 
 // Showing only the important details and hiding the unnecessary implementation details.
 
