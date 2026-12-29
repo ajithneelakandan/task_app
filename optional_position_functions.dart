@@ -31,10 +31,30 @@
 // Hello Ajith
 // Good Morning Rahul
 
-void main() {
-  printgreetMessage("Rahul");
-}
+// void main() {
+//   printgreetMessage("Rahul");
+// }
 
-void printgreetMessage(String name, [String? greet = "Hello"]) {
-  print("$name,$greet");
-}
+// void printgreetMessage(String name, [String? greet = "Hello"]) {
+//   print("$name,$greet");
+// }
+
+// 3. Calculate Area of Rectangle
+
+// Create a function that accepts:
+// - Length (required)
+// - Width (optional, default: 10)
+// Calculate and return the area.
+
+// Example:
+// calculateArea(5);
+// calculateArea(5, 4);
+
+// void main() {
+//   print(calculateArea(5));
+//   print(calculateArea(5, 2));
+// }
+
+// double? calculateArea(double length, [double width = 10]) {
+//   return length * width;
+// }
