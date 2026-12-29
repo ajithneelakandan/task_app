@@ -396,3 +396,44 @@
 // late keyword
 // !nullcheck
 // ??null aware
+
+// void main() async {
+//   print("program finished");
+//   await task("A", 3);
+//   task("B", 2);
+//   await task("C", 1);
+//   print("program finished");
+// }
+
+// task(String name, int seconds) async {
+//   print("$name,$seconds");
+//   await Future.delayed(Duration(seconds: 3));
+//   print("$name,completed");
+// }
+// void main() async {
+//   print("program started");
+//   await task("A", 3);
+//   await task("B", 2);
+//   await task("C", 1);
+//   print("program completed");
+// }
+
+// task(String name, int seconds) async {
+//   print("$name,started");
+//   await Future.delayed(Duration(seconds: seconds));
+//   print("$name,completed");
+// }
+
+// void main() async {
+//   print("program started");
+//   await task("A", 3);
+//   task("B", 2);
+//   await task("C", 1);
+//   print("program completed");
+// }
+
+// task(String name, int seconds) async {
+//   print("$name,started");
+//   await Future.delayed(Duration(seconds: seconds));
+//   print("$name,completed");
+// }
