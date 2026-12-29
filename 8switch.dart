@@ -354,49 +354,89 @@
 
 // (Hint: February has 28 or 29 days.)
 
-import 'dart:io';
+// import 'dart:io';
 
-void main() {
-  stdout.write("Enter your number of the month : ");
-  String num = stdin.readLineSync()!;
-  switch (num) {
-    case "1":
-      print("January has 30 or 31 days");
-      break;
-    case "2":
-      print("February has 28 or 29 days");
-      break;
-    case "3":
-      print("March has 30 or 31 days");
-      break;
-    case "4":
-      print("April has 30 or 31 days");
-      break;
-    case "5":
-      print("May has 30 or 31 days");
-      break;
-    case "6":
-      print("June has 30 or 31 days");
-      break;
-    case "7":
-      print("July has 30 or 31 days");
-      break;
-    case "8":
-      print("August has 30 or 31 days");
-      break;
-    case "9":
-      print("September has 30 or 31 days");
-      break;
-    case "10":
-      print("October has 30 or 31 days");
-      break;
-    case "11":
-      print("November has 30 or 31 days");
-      break;
-    case "12":
-      print("Deceber has 30 or 31 days");
-      break;
-    default:
-      print("Enter a valid number");
-  }
-}
+// void main() {
+//   stdout.write("Enter your number of the month : ");
+//   String num = stdin.readLineSync()!;
+//   switch (num) {
+//     case "1":
+//       print("January has 30 or 31 days");
+//       break;
+//     case "2":
+//       print("February has 28 or 29 days");
+//       break;
+//     case "3":
+//       print("March has 30 or 31 days");
+//       break;
+//     case "4":
+//       print("April has 30 or 31 days");
+//       break;
+//     case "5":
+//       print("May has 30 or 31 days");
+//       break;
+//     case "6":
+//       print("June has 30 or 31 days");
+//       break;
+//     case "7":
+//       print("July has 30 or 31 days");
+//       break;
+//     case "8":
+//       print("August has 30 or 31 days");
+//       break;
+//     case "9":
+//       print("September has 30 or 31 days");
+//       break;
+//     case "10":
+//       print("October has 30 or 31 days");
+//       break;
+//     case "11":
+//       print("November has 30 or 31 days");
+//       break;
+//     case "12":
+//       print("Deceber has 30 or 31 days");
+//       break;
+//     default:
+//       print("Enter a valid number");
+//   }
+// }
+
+// 9. Food Ordering System
+
+// Create a food menu.
+// Choice	Food	Price
+// 1	Burger	₹100
+// 2	Pizza	₹200
+// 3	Sandwich	₹80
+// 4	Biryani	₹150
+
+// Accept the user's choice and display the food name and price.
+
+// import 'dart:io';
+
+// void main() {
+//   print("---------Food Menu----------");
+//   print("choice   Food        Price");
+//   print("  1      Burger      100");
+//   print("  2      Pizza       200");
+//   print("  3      Sandwich    80");
+//   print("  4      Biryani     150");
+//   stdout.write("Enter your choice : ");
+//   String choice = stdin.readLineSync()!;
+//   switch (choice) {
+//     case "1":
+//       print('You selected: Burger - Price: ₹100');
+//       break;
+//     case "2":
+//       print('You selected: Pizza - Price: ₹200');
+//       break;
+//     case "3":
+//       print('You selected: Sandwich - Price: ₹80');
+//       break;
+//     case "4":
+//       print('You selected: Biryani - Price: ₹150');
+//       break;
+//     default:
+//       print('Invalid choice! Please select a number between 1 and 4.');
+//   }
+// }
